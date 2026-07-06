@@ -24,10 +24,10 @@ A machine learning project that predicts industrial machine failures using senso
 - Accuracy: **98.05%**
 
 ## 📁 Files
-- Predictive_Maintenance_Project.ipynb
+- Predictive Maintenance Project.ipynb
 - predictive_maintenance.csv
-- Project_Presentation.pptx
-- Problem39.pdf
+- Project PPT.pptx
+- AICTE Problem39.pdf
 
 ## 📌 Outcome
 The model successfully predicts machine failures using industrial sensor data, enabling proactive maintenance and improving operational efficiency.
